@@ -1,0 +1,13 @@
+{
+  "name": "kotoba-study-coach",
+  "description": "JLPT vocabulary coach for study reports exported from ことば: diagnosis, tricky-word clinic, reading passages, quizzes and progress comparison.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Peifeng Wang",
+    "email": "root@wangpeifeng.com"
+  },
+  "homepage": "https://github.com/peifengdev/kotoba-skills",
+  "repository": "https://github.com/peifengdev/kotoba-skills",
+  "license": "MIT",
+  "keywords": ["japanese", "jlpt", "vocabulary", "fsrs", "study-coach"]
+}

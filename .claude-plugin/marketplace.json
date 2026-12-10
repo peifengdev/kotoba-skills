@@ -1,0 +1,17 @@
+{
+  "name": "kotoba-skills",
+  "owner": {
+    "name": "Peifeng Wang",
+    "email": "root@wangpeifeng.com"
+  },
+  "metadata": {
+    "description": "Agent skills for the ことば (Kotoba) JLPT vocabulary app."
+  },
+  "plugins": [
+    {
+      "name": "kotoba-study-coach",
+      "source": "./plugins/kotoba-study-coach",
+      "description": "JLPT vocabulary coach for study reports exported from ことば: diagnosis, tricky-word clinic, reading passages, quizzes and progress comparison."
+    }
+  ]
+}
