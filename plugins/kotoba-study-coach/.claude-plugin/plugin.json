@@ -1,7 +1,7 @@
 {
   "name": "kotoba-study-coach",
-  "description": "JLPT vocabulary coach for study reports exported from ことば: diagnosis, tricky-word clinic, reading passages, quizzes and progress comparison.",
-  "version": "1.0.0",
+  "description": "JLPT vocabulary coach for study reports exported from ことば: finds why words are forgotten, plans the week and the exam pace, tricky-word clinic, reading passages, JLPT-style quizzes and progress checks.",
+  "version": "1.1.0",
   "author": {
     "name": "Peifeng Wang",
     "email": "root@wangpeifeng.com"

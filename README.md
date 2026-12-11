@@ -6,11 +6,13 @@ Get personal study advice from an AI, based on your own record in [ことば](ht
 
 ことば can export your study record as a short text file. Give it to an AI and it acts as your JLPT vocabulary coach. It will:
 
-- tell you how your study is going, using your real numbers, and which settings to change in the app
-- explain your most-forgotten words side by side (same reading, similar kanji, similar meaning), with ways to remember them
+- find why you forget, not only how often: whether new words fail to stick, fade over time, or are recognised but can't be recalled
+- tell you what to change in the app, with the setting and the value, and which number should improve
+- plan your next 7 days around the time you really study, and work out the pace your JLPT date needs
+- explain your most-forgotten words next to the words you mix them up with (same reading, shared kanji, similar meaning)
 - write a short Japanese reading at your level, using the words you keep forgetting
-- quiz you on those words in new sentences and mark your answers
-- compare two exports and show your progress
+- quiz you in the question types of the real JLPT and mark your answers
+- compare two exports and check whether last time's advice worked
 
 You don't need to install anything or be technical. Choose the way that fits you:
 
@@ -27,7 +29,7 @@ You don't need to install anything or be technical. Choose the way that fits you
 4. Leave **Include the Prompt** on and tap **Copy**.
 5. Open ChatGPT, Claude, Gemini or any chat AI, paste, and send.
 
-The AI answers in four parts: a diagnosis, your tricky words explained, a short reading with questions, and what to change in the app next week. Then keep the conversation going, for example:
+The AI answers in six short parts: a summary, the two or three things that hold you back (with the cause and what to do), the words to fix first, a short reading with questions, a plan for this week, and what to compare next time. Then keep the conversation going, for example:
 
 - "Quiz me on these words, one at a time."
 - "Explain 掃く and 吐く again, more simply."
@@ -46,7 +48,9 @@ A *skill* is a set of instructions an AI agent loads when it needs them. This on
 
 - exactly how the ことば report is built
 - which settings the app has
-- five ways to coach you: diagnosis, tricky-word clinic, readings, quizzes, and progress between two reports
+- how to find the cause behind your numbers, and how to tell a real difference from chance
+- how to teach words for your first language
+- five ways to coach you: a coaching review with a week's plan, tricky-word clinic, readings, JLPT-style quizzes, and progress since last time
 
 **Claude Code:** type these two commands in a session.
 
@@ -62,11 +66,13 @@ Then:
 1. In ことば, tap **Share** instead of Copy and save the file (`kotoba-report-YYYY-MM-DD.md`) to your working folder. You can switch **Include the Prompt** off, because the skill has its own instructions.
 2. Ask, for example:
    - "Here's my latest ことば report. How am I doing?"
+   - "Why do I keep forgetting words?"
+   - "Am I on pace for N4 in July?"
    - "Make me a reading with my tricky words."
    - "Quiz me on the words I missed this week."
    - "Compare kotoba-report-2026-11-10.md with kotoba-report-2026-12-10.md."
 
-Export once a week or once a month and keep the files: comparing them shows your progress.
+Export once a week and keep the files. The agent can save its plan next to them, and next time it starts by checking whether the plan worked.
 
 ## Languages
 
@@ -106,7 +112,7 @@ No. The file is made on your phone. It goes only where you paste or share it you
 It holds no name, Apple ID or account. See [what's in it](plugins/kotoba-study-coach/skills/kotoba-study-coach/references/report-format.md) and a [sample](examples/sample-report.md).
 
 **Does it cost anything?**
-The export and the skill are free. Free plans of the chat AIs handle the file, which is about 6,000–9,000 characters.
+The export and the skill are free. Free plans of the chat AIs handle the file, which is about 15,000 characters.
 
 **Which AI should I use?**
 Any recent one works. The prompt and the data are the same for all of them.
