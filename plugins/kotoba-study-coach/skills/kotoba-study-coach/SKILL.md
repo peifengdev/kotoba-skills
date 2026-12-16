@@ -101,7 +101,7 @@ Read [references/word-coaching.md](references/word-coaching.md). In brief:
   - mark it right or wrong
   - explain in one or two lines why the right choice is right and why their choice was tempting
   - keep the score
-- At the end: the score, the pattern in the mistakes (readings? usage? a confusable pair?), and the words to drill in the app with 苦手特訓.
+- At the end: the score, the pattern in the mistakes (readings? usage? a confusable pair?), and the words to look over before the next 苦手特訓 (the app picks the drill's five words itself).
 
 ### E. Progress since last time
 

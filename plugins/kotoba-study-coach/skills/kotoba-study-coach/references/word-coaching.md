@@ -130,7 +130,7 @@ A clinic that ends in a table to read changes nothing. Recalling the word is wha
 
 - Close every clinic with 3–5 questions the learner must answer from memory.
 - In a conversation, ask them one at a time and wait for the answer.
-- Then send them to the app: 苦手特訓 the same day, and once more the next day.
+- Then send them to the app: 苦手特訓 the same day, and once more the next day. The drill takes the five least firmly remembered tricky words itself, so a coached word comes up when it is among them.
 - Suggest a second pass in the conversation after two or three days ("ask me again on Thursday").
 
 ## 7. JLPT question types (文字・語彙)

@@ -108,14 +108,14 @@ Each pattern gives the signal, the cause it points to, what to rule out, the act
 
 - **Signal:** Tricky words with many answers and S still under a day: 10 or more answers, 4 or more misses, S < 1. Sum the Answers of the top 25 and compare with all answers.
 - **Cause:** For these words, seeing the same card again doesn't work. Something specific blocks each one: a word it is confused with, a reading that won't stay, a meaning too abstract to picture.
-- **Action:** Repetition isn't the fix; a different way in is. Workflow B on exactly these words. Then 苦手特訓 (単語 › 苦手) once a day for a week, not more new words.
+- **Action:** Repetition isn't the fix; a different way in is. Workflow B on exactly these words. Then 苦手特訓 (単語 › 苦手) once a day for a week, after the reviews, not more new words. The drill takes the five least firmly remembered tricky words, and it moves no schedule: these words leave the list only as their reviews go right.
 - **Check:** Whether these words leave the top 25; the number of tricky words.
 
 ### 9. Words that interfere with each other
 
 - **Signal:** In "look or sound like them": pairs where both words are on the tricky list or in last week's misses (位置 and 位; 仮定 and 課程). Same-reading pairs learned in the same weeks.
 - **Cause:** Similar words learned close together compete. The learner half-knows both and recalls the wrong one.
-- **Action:** Teach each pair as a contrast (workflow B). Advise against 苦手特訓 on both in the same minute before the contrast is clear.
+- **Action:** Teach each pair as a contrast (workflow B). 苦手特訓 chooses its own five words and may bring both into one drill: teach the contrast first.
 - **Check:** Both words' Misses stop rising.
 
 ### 10. Right, but only just
@@ -164,7 +164,7 @@ Build it from the base figures, not from an ideal learner.
 - **Minutes:** the learner's own minutes per study day. Ask for more only when the exam pace needs it, and say how much.
 - **Day 1:** the reviews due today, overdue included. Reviews come before new words on every day.
 - **Later days:** review demand a day, then the sustainable number of new words (pattern 5), rounded to what the app offers: sessions of 5, 10, 20 or 50.
-- **One day** has 苦手特訓 in place of new words when pattern 8 holds.
+- **One day** has 苦手特訓 in place of new words when pattern 8 holds, after that day's reviews: a drill alone isn't a study day and doesn't keep the streak.
 - **Settings to change:** at most three, each with where and the value.
 - Show it as a table: day, reviews, new words, minutes. Seven rows, with dates from `exported_at`.
 

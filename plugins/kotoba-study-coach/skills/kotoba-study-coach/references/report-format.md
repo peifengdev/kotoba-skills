@@ -58,7 +58,7 @@ v2 comes from ことば 2.6, where a word climbs a ladder of four cards and its 
    - by time of day
    
    A new word's first sight, and a miss on a card new to the word, are left out of all of these, so they measure memory.
-6. **Tricky words (苦手)**: the top 25 tricky words, most troublesome first, with the total count. Columns:
+6. **Tricky words (苦手)**: the top 25 tricky words, the least firmly remembered first (lowest S; on a tie, the higher D), with the total count. Columns:
    - word, reading (– when written in kana), level, parts of speech, meaning
    - Answers: every answer given for the word
    - Misses: times it was forgotten after being learned (see FSRS terms)
@@ -117,13 +117,19 @@ The learner doesn't choose the card type. Each word climbs one card at a time, o
 | cloze again, after FSRS's own gap | 七分咲き | 満開 |
 | cloze | 満開 and after | stays 満開 |
 
-For a word answered right every time, the cards come on days 0, 1, 4 and 11, and 満開 on about day 56: gaps are capped at 1, 3 and 7 days while a word climbs, and FSRS sets them after that. A miss keeps the stage and asks the same card next time; the same card missed on two due days running takes the word one rung down. Practice of words not yet due (苦手特訓, お気に入り, a part of speech, もう一度) asks the current card and goes to FSRS, but never moves the ladder.
+For a word answered right every time, the cards come on days 0, 1, 4 and 11, and 満開 on about day 56: gaps are capped at 1, 3 and 7 days while a word climbs, and FSRS sets them after that. A miss keeps the stage and asks the same card next time; the same card missed on two due days running takes the word one rung down. Practice of words not yet due (お気に入り, a part of speech) asks the current card and goes to FSRS, but never moves the ladder. もう一度 (the missed words again, after a session) and 苦手特訓 record nothing (see "苦手特訓 is not in the report").
 
 So the card-type table follows where the learner's words are. Early on there are few cloze answers: that is their stage, not a choice to avoid them. A mature learner's answers are mostly cloze.
 
 ### A new card's first try
 
 When a word reaches a card it has never had (the pick, the reading or the spelling), a miss on the first try counts as not yet learned, not forgotten: FSRS is left alone, the card comes back the next day, and the miss is left out of the whole report (Misses, Wrong on, the recall table, the weak spots, `true_retention`). A right first try counts as usual. So the pick, reading and cloze accuracies read somewhat high, most for a learner whose words are still climbing; the second try, the next day, lands in the 1–3 days row.
+
+### 苦手特訓 is not in the report
+
+From 2.6 a drill takes the five least firmly remembered tricky words (due words that haven't been answered today wait for the review) through all four cards in rounds: the meaning picked out of four, the pick (例文で選ぶ), the reading (読み, not for kana words) and the spelling (例文で書く). A missed card comes back once at the end of its round. Nothing from a drill is recorded: no stage, S, D, Misses or due date moves, and it is no study day, so it gives no petal and doesn't keep the streak. The app keeps the drill's own tally on the device only, and the report doesn't carry it.
+
+So drill answers are in none of the counts, accuracies, Day by day or the streak. A learner who drills a lot studies more than the report shows; ask rather than guess. A tricky word leaves the list only through reviews (S reaching 15 days), so the drill's effect shows at the next review, not in the drill.
 
 ### By how the answer is given
 
@@ -158,7 +164,7 @@ Words studied before 2.6 kept the stage their stability gave them then (under 4 
 - **S, stability**: days until the chance of recall falls to 90%.
 - **D, difficulty**: from 1 (easy) to 10 (hard). It rises with each miss.
 - **Misses (lapses)**: times a word was forgotten after it had been learned.
-- **Tricky (苦手)**: a word with S under 15 days that has been missed at least twice, or missed once with D of 6.8 or more, or kept hard (D of 8 or more after 3 reviews). Not by the stage: on the ladder a miss keeps the stage, so a word forgotten often can still be in bloom. The ranking favours misses, then D, then low S.
+- **Tricky (苦手)**: a word with S under 15 days that has been missed at least twice, or missed once with D of 6.8 or more, or kept hard (D of 8 or more after 3 reviews). Not by the stage: on the ladder a miss keeps the stage, so a word forgotten often can still be in bloom. Listed by S, lowest first (on a tie, the higher D), so a word forgotten in today's review comes first; Misses only decide whether a word is tricky, not its place. It leaves the list when S reaches 15 days.
 
 ### Accuracy
 
@@ -170,7 +176,7 @@ An answer counts as correct unless it was graded "again": a left swipe or もう
 
 `schema: kotoba-report/v1` comes from ことば 2.4–2.5. Read it with these changes:
 
-- **Stages followed stability S**: つぼみ still in learning steps, 咲き始め under 4 days, 五分咲き 4–15, 七分咲き 15–60, 満開 60 or more. Tricky words were those below 七分咲き.
+- **Stages followed stability S**: つぼみ still in learning steps, 咲き始め under 4 days, 五分咲き 4–15, 七分咲き 15–60, 満開 60 or more. Tricky words were those below 七分咲き, and the list put most misses first, then D, then low S; the order of a v1 and a v2 list doesn't compare.
 - **Cards followed the stage**: つぼみ and 咲き始め got word → meaning, 五分咲き meaning → Japanese, 七分咲き and 満開 mostly the cloze with the other two mixed in. A missed word fell back as far as its stability fell. In the recall table, the 4–14 days row was where the card turned to meaning → Japanese, so a drop there was often the harder card.
 - **No pick or reading card**, and no first-try rule: every miss counted.
 - **`settings.kana_tiles`**: かなで答える. On, the meaning → Japanese and cloze cards were spelled with kana tiles; off, they were self-graded. The setting is gone from 2.6.
