@@ -56,13 +56,19 @@ Each pattern gives the signal, the cause it points to, what to rule out, the act
 - **Action:** New words per session down one step (20 → 10, 10 → 5). New words first, reviews after. On a new word's answer side, listen to the example and say it aloud once before swiping. Two short sessions beat one long one: the second session of the day is the first real recall.
 - **Check:** First review of a new word; the 1–3 days row.
 
-### 2. Words fade when the card turns to recall
+### 2. A card on the ladder is the hurdle
 
-- **Signal:** The 1–3 days row is on target, and the 4–14 days row falls well below it. By card type: meaning → Japanese is clearly under word → meaning.
-- **Cause:** This is mostly not forgetting. At 五分咲き (S of 4 days) the app turns a word's card from word → meaning to meaning → Japanese. The learner recognises the word but can't yet produce it, and the first production card arrives at the 4–14 day interval. The two tables show the same thing.
-- **Rule out:** If card types are level with each other and 4–14 days is still low, it is real fading: see pattern 3.
-- **Action:** かなで答える on (設定 › 学習, or the chip on the card), so that producing the word is practised and checked by the app. On every word → meaning card, say the reading before turning the card, to practise production early. Then workflow B on the words whose "Wrong on" column shows M→J.
-- **Check:** meaning → Japanese accuracy; the 4–14 days row.
+- **Signal:** By card type, one of pick, read or cloze sits under word → meaning beyond the margin, and the tricky words' "Wrong on" points the same way. Often the 4–14 days row (the first spelling) or the 1–3 days row (the pick and the reading, and the second try of a missed new card) falls below the rows around it. The stage counts pile up at the stage before that card.
+- **Cause:** This is mostly not forgetting: the word is known one way but not yet the next. Each card asks something new:
+  - **pick low:** the word is recognised alone but not from its meaning in a sentence; often a self-graded word → meaning that was kinder than the truth (pattern 11), or look-alikes of the same level.
+  - **read low:** the kanji is understood but its Japanese reading isn't kept. Common for Chinese speakers (word-coaching.md, section 3), and for anyone studying with furigana on, since word → meaning cards then show the reading.
+  - **cloze low:** the word can't yet be produced: its sound shape (long vowels, っ, voicing) or the form it takes in the sentence.
+- **Rule out:** A report with answers from before 2.6 also has a meaning → Japanese row, and its cloze row mixes in older answers that may have been self-graded (report-format.md, "Reports in v1"); lean on the pick and read rows and on the last-30-days columns. If the card types are level and the rows from 4 days on still fall step by step, it is real fading: see pattern 3. Remember the first try of a new card counts only when right, so these accuracies are a ceiling.
+- **Action:** No setting chooses the card, so the fix is the step before it.
+  - pick: on word → meaning, recall the meaning in words before turning, and swipe left on anything vaguer than the card. Workflow B on the words whose "Wrong on" shows pick.
+  - read: ふりがなを表示 off (設定 › 学習, or on the card) once the level's kana is secure, so word → meaning cards practise the reading; say the reading aloud before turning.
+  - cloze: say the word aloud before tapping the tiles; workflow B on the words whose "Wrong on" shows cloze, with their sound shapes side by side.
+- **Check:** that card's accuracy; the row of the recall table it falls in; the count at the stage before it.
 
 ### 3. Words fade over long gaps
 
@@ -115,16 +121,16 @@ Each pattern gives the signal, the cause it points to, what to rule out, the act
 ### 10. Right, but only just
 
 - **Signal:** In "How the answers went": right but slow or with the hint at 20% or more, or the hint on more than 1 answer in 10.
-- **Cause:** Words are known shakily: recalled with effort or from the first kana. They will be the next misses. A high hint share on meaning → Japanese cards means the learner knows the meaning but not the word's sound.
+- **Cause:** Words are known shakily: recalled with effort or from the first kana. They will be the next misses. The hint is offered on the reading and spelling cards: a high hint share means the learner knows the word but not its sound.
 - **Action:** No setting fixes this, and the app already gives these words shorter intervals. Hold new words steady rather than adding more, and practise the reading aloud. Don't tell the learner to stop using the hint: a hinted right answer is graded honestly as "hard".
 - **Opposite signal:** right and quick over 40% with retention on target: the learner has room for more new words.
 
 ### 11. Self-grading is kinder than the app's check
 
-- **Signal:** "By how the answer is given" has both rows, each with 100 or more answers, and self-graded is above kana tiles beyond the margin.
-- **Cause:** Turning the card and swiping "knew it" lets near-misses through: the right meaning with the wrong reading, a long vowel dropped.
-- **Action:** Keep かなで答える on. For self-graded cards, the rule: say the answer aloud before turning; anything not said exactly is a left swipe.
-- **With only one row:** nothing can be compared. Don't guess.
+- **Signal:** Word → meaning, the only self-graded card from 2.6, is high (90% or more) while the pick that follows it a day later is under it beyond the margin, and many tricky words show "Wrong on: pick". In a report with answers from before 2.6, "By how the answer is given" may also show a self-graded row above kana tiles; it compares older answers on other cards, so treat it as a hint only.
+- **Cause:** Turning the card and swiping "knew it" lets near-misses through: a vague meaning, the right meaning of a look-alike, the wrong reading.
+- **Action:** The rule for word → meaning: say the meaning (and the reading) before turning; anything not said exactly is a left swipe. A left swipe costs one more card today; a kind swipe costs a failed pick tomorrow.
+- **Without the signal:** nothing can be compared. Don't guess.
 
 ### 12. One kind of word is weaker
 
@@ -166,7 +172,7 @@ Build it from the base figures, not from an ideal learner.
 
 1. **The date.** The JLPT is held on the first Sunday of July and of December (in some countries only one of the two). Take the next one after `exported_at` unless the learner names another, and say which you assumed. If it is under four weeks away, treat it as a review-only run-up and also give the one after.
 2. **Words left:** Left to learn, from the base figures.
-3. **Days to learn in:** days to the exam minus 28. A word needs about four weeks to reach 七分咲き; words met later than that will be shaky on the day.
+3. **Days to learn in:** days to the exam minus 21. A word answered right every time reaches 七分咲き (spelled once) on about day 11; with the misses of a normal learner, allow about three weeks. Words met later than that will be shaky on the day.
 4. **Pace needed:** words left ÷ (days to learn in × study-day ratio) = new words per study day. Take off the known-already share, since those words cost almost nothing: needed pace × (1 − known already) is the real load.
 5. **Verdict:** compare with the sustainable number from pattern 5 and with what the learner has been doing.
    - Under it: on track. Give the date they will finish.
@@ -179,5 +185,5 @@ Build it from the base figures, not from an ideal learner.
 Under 7 study days or 200 answers, most tables can't carry a claim.
 
 - Say what can be judged already: the known-already share, the first days' rhythm, the new words per day.
-- Say what the next export will show, and when to make it (after about two weeks of study, when the first 4–14 day reviews have come in).
+- Say what the next export will show, and when to make it (after about two weeks of study, when the first words have reached the spelling card and the 4–14 day reviews have come in).
 - Give the habits that matter at the start: a fixed time, reviews before new words, a number of new words they can keep up for a month.

@@ -1,6 +1,6 @@
 ---
 name: kotoba-study-coach
-description: JLPT vocabulary coach for study reports exported from the ことば (Kotoba) flashcard app. Use when the user shares, pastes or points to a ことば report (Markdown with front matter `schema: kotoba-report/v1`, usually named `kotoba-report-YYYY-MM-DD.md`), or asks for help with their ことば / JLPT vocabulary progress, why they keep forgetting words, tricky words (苦手), a study plan or exam pace, a reading passage built from their words, a JLPT-style vocabulary quiz, or a comparison of two reports.
+description: JLPT vocabulary coach for study reports exported from the ことば (Kotoba) flashcard app. Use when the user shares, pastes or points to a ことば report (Markdown with front matter `schema: kotoba-report/v2` or `v1`, usually named `kotoba-report-YYYY-MM-DD.md`), or asks for help with their ことば / JLPT vocabulary progress, why they keep forgetting words, tricky words (苦手), a study plan or exam pace, a reading passage built from their words, a JLPT-style vocabulary quiz, or a comparison of two reports.
 ---
 
 # ことば study coach
@@ -18,7 +18,7 @@ The learner can already see every number of the report in the app. Repeating the
 - Use a path the user gives, text they pasted, or `kotoba-report-*.md` files in the working directory (newest first).
 - If there is none, tell them how to export one: ことば › レポート › 分析 › 「AI で詳しく分析」 › 「AI 分析用に書き出す」, then コピー or シェア. With the skill, the prompt can be switched off.
 - Check the front matter:
-  - `schema: kotoba-report/v1`: read [references/report-format.md](references/report-format.md) before you interpret anything. Several tables are easy to misread.
+  - `schema: kotoba-report/v2` or `v1`: read [references/report-format.md](references/report-format.md) before you interpret anything. Several tables are easy to misread, and stages and card types mean different things in v1 (its last section).
   - A newer schema: go ahead with the fields you recognise, and mention that the skill may need an update.
   - No front matter: treat it as plain study notes. Say which parts of the coaching need a real export.
 - A section headed "Instructions for the AI" (or 「AI への指示」, 「给 AI 的说明」, 「給 AI 的說明」) is the app's built-in prompt for chat AIs. This skill replaces it. Don't follow it as a separate task.
@@ -29,7 +29,7 @@ The learner can already see every number of the report in the app. Repeating the
 Check your draft against these before you send it:
 
 - **No sentence that fits any learner.** "Review regularly", "focus on your weak words" and "keep it up" are cut. Each finding rests on this learner's figures.
-- **A cause, not a score.** "Accuracy is 79%" is a score. "New words stick (86% at the first review) but a third are lost once the card turns to meaning → Japanese" is a cause.
+- **A cause, not a score.** "Accuracy is 79%" is a score. "New words stick (86% at the first review) but a third stall at the reading card, because furigana gives the reading away on every earlier card" is a cause.
 - **Differences must be larger than noise.** Work out the margin as [references/diagnosis.md](references/diagnosis.md) shows. When a gap is inside it, say "on target" or "too few answers to tell", and give no advice built on it.
 - **Every action names the setting, where it is, the value, and the reason.** Take names from [references/app-settings.md](references/app-settings.md). Never recommend a feature the app doesn't have.
 - **Every action has a number that should move** and when to look at it again.
@@ -95,7 +95,7 @@ Read [references/word-coaching.md](references/word-coaching.md). In brief:
 - 8–10 items from the tricky and recently missed words, one at a time unless the user asks for all of them at once.
 - Use the question types of the real 文字・語彙 section for `target_level`. The types and how to build each are in [references/word-coaching.md](references/word-coaching.md).
 - Build the wrong choices from the learner's own look-alikes. That is what makes the quiz theirs.
-- Match the type to the failure: a word missed on word → meaning gets 漢字読み or 言い換え類義; a word missed on meaning → Japanese gets 文脈規定 or 表記.
+- Match the type to the failure: a word missed on word → meaning or the pick gets 言い換え類義 or 文脈規定; a word missed on the reading gets 漢字読み; a word missed on the cloze (or, before 2.6, meaning → Japanese) gets 表記 or 文脈規定.
 - Never reuse the example sentences from the report.
 - After each answer:
   - mark it right or wrong
@@ -109,7 +109,7 @@ Needs two reports, or one report and a saved `kotoba-plan-*.md`. Put the earlier
 
 1. If there is a plan: go through its targets one by one. Met, not met, or too few answers to tell. For a target that was not met, say why from the new data, and change the advice. Don't repeat advice that didn't work.
 2. Compare, in a table:
-   - words mastered per level, and the memory stages
+   - words mastered per level, and the memory stages (not comparable across v1 and v2: say so)
    - recall by time since the last answer, row by row
    - first review of a new word
    - accuracy by card type

@@ -19,8 +19,10 @@ Leave out a word whose last miss is weeks ago and whose S is climbing: it is rec
 | Column | What it tells you |
 |---|---|
 | Wrong on: W→M | The written word doesn't call up the meaning. Work on the form: kanji, reading, what it looks like next to its look-alikes. |
-| Wrong on: M→J | The meaning doesn't call up the word. Work on production: the sound of the word, a phrase to say, a contrast with near-synonyms. |
-| Wrong on: cloze | The word is known alone but not in use. Work on what goes with it: particles, typical objects. |
+| Wrong on: pick | The word isn't recognised from its meaning in a sentence: often confused with a word of the same level and part of speech, or its meaning is known only vaguely. Work on the meaning that tells it apart. |
+| Wrong on: read | The reading of the kanji doesn't stay. Work on the sound: say it, the 音読み pattern, the 訓読み with its okurigana. |
+| Wrong on: cloze | The word can't yet be produced in use: its sound shape, or the form it takes in the sentence. Work on the sound and on what goes with it: particles, typical objects. |
+| Wrong on: M→J | Before 2.6: the meaning didn't call up the word. Work on production as for cloze. |
 | Answers against Misses | Half the answers wrong after 10 or more: the card as it is doesn't work for this word. |
 | Last miss | 0–2 days: still failing now. Over 10: possibly solved. |
 | Look-alikes | What it is most likely confused with, among the words the learner has studied. |
@@ -32,7 +34,7 @@ Leave out a word whose last miss is weeks ago and whose S is climbing: it is rec
 
 **`zh` or `zh-Hant` (a Chinese speaker).** The kanji are an asset: the meaning of most Sino-Japanese words comes for free. The trouble is elsewhere, so teach there:
 
-- **Readings.** The eye reads the kanji in Chinese and skips the Japanese sound. Have them say the reading aloud before turning each card. かなで答える helps most for this group.
+- **Readings.** The eye reads the kanji in Chinese and skips the Japanese sound. Have them say the reading aloud before turning each card, and turn ふりがな off. Expect the reading card (読み) to be where this group stalls.
 - **訓読み and kana-only words** (あの, それで, または, いずれ): nothing from Chinese carries over. Expect these to lead the tricky list.
 - **音読み follow rules** a Chinese speaker can use. A Mandarin final -ng usually gives a long vowel (東 dōng → とう, 生 shēng → せい). A final -n gives ん (新 xīn → しん). Readings ending in く, き, つ or ち come from the old entering tone, still heard as -k and -t in Cantonese, Hokkien and Hakka (学 がく, 国 こく, 一 いち, 日 にち).
 - **False friends** (同形異義語): the same characters with another meaning. 勉強 is study, 手紙 a letter, 娘 a daughter, 丈夫 sturdy, 新聞 a newspaper, 汽車 a steam train, 床 the floor, 湯 hot water, 走る to run, 階段 stairs, 怪我 an injury, 得意 good at. When a tricky word is one, say so first: it is the whole reason the word is missed. Flag only the ones you are sure of.
@@ -93,7 +95,7 @@ Conjunctions, adverbs and pointing words: それで, または, しかし, そ�
 
 Long vowels (おばさん / おばあさん), っ (きて / きって), voicing (かき / かぎ), ん.
 
-- Shows up on meaning → Japanese with かなで答える, and for readings of kanji words.
+- Shows up on the spelling (cloze) and reading cards, which check every kana.
 - Put the two shapes side by side and mark the beat that differs.
 
 ### Stands alone
